@@ -25,8 +25,6 @@
   - Scrum Master: _`Dorota`_
   - Team Lead : _`Mateusz`_
 
-## Getting Started
-
 ## Komendy
 
 ### Build strony:
@@ -53,7 +51,7 @@ npm run server:dev
 npm run lint
 ```
 
-#
+
 
 ## Workflow
 
