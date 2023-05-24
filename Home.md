@@ -27,8 +27,6 @@
 
 ## Getting Started
 
-#
-
 ## Komendy
 
 ### Build strony:
