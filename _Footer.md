@@ -1,2 +1,2 @@
 ### Swagger
-https://app.swaggerhub.com/apis-docs/MATEUSZMARTINN/wallet-backend/0.5.0
+https://app.swaggerhub.com/apis-docs/MATEUSZMARTINN/wallet-app/1.0.0
