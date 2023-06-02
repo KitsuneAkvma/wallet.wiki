@@ -1,4 +1,4 @@
-Sure! I've made some improvements to the documentation, formatted it using markdown, and added some additional details:
+
 
 # Wallet App API Documentation
 
